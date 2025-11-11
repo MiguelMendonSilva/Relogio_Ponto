@@ -57,7 +57,7 @@ document.getElementById("login-form").addEventListener("submit", function (event
         if (usuarioEncontrado.perfil === 'rh') {
             redirecionarPara = "rh_dashboard.html"; // CORRIGIDO
         } else if (usuarioEncontrado.perfil === 'gestor') {
-            redirecionarPara = "/gestor_dashboard.html"; // CORRIGIDO
+            redirecionarPara = "gestor_dashboard.html"; // CORRIGIDO
         } else {
             redirecionarPara = "funcionario_dashboard.html"; // CORRIGIDO
         }
@@ -67,4 +67,5 @@ document.getElementById("login-form").addEventListener("submit", function (event
     } else {
         alert("Usuário ou senha incorretos");
     }
+
 });
